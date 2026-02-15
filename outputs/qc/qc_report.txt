@@ -1,0 +1,18 @@
+QC REPORT - CDISC Pilot SDTM (DM/AE) -> ADaM-like (ADSL/ADAE) + TLF
+Run time: 2026-02-12 21:24:01.17561
+
+ADSL rows: 306
+ADSL unique USUBJID: 306
+PASS: ADSL is 1 record per subject
+
+DM unique USUBJID: 306
+PASS: DM subject count matches ADSL
+
+ADAE duplicate keys (USUBJID+AETERM): 0
+PASS: ADAE key uniqueness OK
+
+AE subjects not found in ADSL: 0
+PASS: All AE subjects found in ADSL
+
+TRT01P missing in ADSL: 0
+PASS: TRT01P complete
